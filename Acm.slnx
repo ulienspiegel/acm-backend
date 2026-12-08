@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Acm.Api/Acm.Api.csproj" />
+  <Project Path="tests/Acm.Api.Tests/Acm.Api.Tests.csproj" />
+</Solution>

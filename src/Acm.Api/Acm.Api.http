@@ -1,0 +1,21 @@
+@baseUrl = http://localhost:5080
+
+### Search for concerts
+POST {{baseUrl}}/api/concerts/search
+Content-Type: application/json
+
+{
+  "artists": ["The Cure", "PJ Harvey"],
+  "from": "2027-01-01",
+  "to": "2027-12-31"
+}
+
+### Invalid date range (400)
+POST {{baseUrl}}/api/concerts/search
+Content-Type: application/json
+
+{
+  "artists": ["The Cure"],
+  "from": "2027-12-31",
+  "to": "2027-01-01"
+}
