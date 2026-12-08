@@ -1,6 +1,6 @@
 # Amazing Concert Map — backend
 
-Planned ASP.NET Core API on .NET 10. Its first job is to issue developer tokens for the localhost Apple Music connector. The concert search API comes next.
+Planned ASP.NET Core Minimal API on .NET 10, with NUnit tests. The MVP searches European concerts by artist name and date range, starting with Ticketmaster. Apple Music import is planned for later.
 
 - [Backend development plan](PLAN.md)
 - Companion repository: `acm-frontend`
